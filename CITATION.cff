@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this material, please cite the publication below."
+title: "GeSe-based non-invasive glucose biosensor: data and analysis"
+authors:
+  - family-names: Kopp
+    given-names: Maximilian B.
+    orcid: "https://orcid.org/0009-0008-6431-8137"
+    affiliation: Rice University
+repository-code: "https://github.com/maximilian-kopp/gese-glucose-biosensor"
+preferred-citation:
+  type: article
+  title: "Next-Generation Polarimetric Biosensors: Machine Learning–Driven GeSe Photodetectors for Noninvasive Glucose Monitoring"
+  authors:
+    - family-names: Kopp
+      given-names: Maximilian B.
+  journal: "Biosensors and Bioelectronics: X"
+  volume: 28
+  start: 100725
+  year: 2025
+  doi: 10.1016/j.biosx.2025.100725
+references:
+  - type: article
+    title: "Flexible Nanomaterial Sensors for Non-Invasive Health Monitoring"
+    authors:
+      - family-names: Kopp
+        given-names: Maximilian B.
+    journal: "Applied and Computational Engineering"
+    volume: 72
+    start: 45
+    end: 58
+    year: 2024
+    doi: 10.54254/2755-2721/72/20240981
