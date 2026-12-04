@@ -6,6 +6,15 @@ authors:
     given-names: Maximilian B.
     orcid: "https://orcid.org/0009-0008-6431-8137"
     affiliation: Rice University
+abstract: "Data transcribed from the published papers and the underlying research report, helper scripts that recompute stated values, and analysis tools for polarization-scan fitting and calibration validation for a flexible GeSe polarimetric glucose-sensing platform (laboratory stage; in vitro)."
+keywords:
+  - GeSe
+  - photodetector
+  - polarimetry
+  - glucose sensing
+  - flexible electronics
+  - machine learning calibration
+license: MIT
 repository-code: "https://github.com/maximilian-kopp/gese-glucose-biosensor"
 preferred-citation:
   type: article
