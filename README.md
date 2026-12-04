@@ -147,7 +147,7 @@ The photographs in the previous section are from the author's site. The figures 
 ## Awards
 
 - **S.T. Yau High School Science Award** — Bronze Medal, Physics (North America), 2024
-- **NJSHS National Symposium** — 3rd Place Poster Award, 2024
+- **NJSHS National Symposium** — 3rd Place Poster Award (Dept. of Defense), 2024
 
 ## Tools & Technologies
 
